@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Kids Toy Shop</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f9ff;
+}
+
+header{
+    background:#ff6b6b;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#4ecdc4;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+    background:#ffe66d;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.products{
+    padding:40px;
+    text-align:center;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 20px;
+    background:#ff6b6b;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🧸 Happy Kids Toy Shop</h1>
+    <p>Fun Toys for Happy Kids</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Toys</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to Happy Kids Toy Shop</h1>
+    <p>Find the best toys for children of all ages.</p>
+</section>
+
+<section class="products">
+    <h2>Popular Toys</h2>
+    <br>
+
+    <div class="product-grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=500" alt="Toy Car">
+            <h3>Toy Car</h3>
+            <p>₹499</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500" alt="Teddy Bear">
+            <h3>Teddy Bear</h3>
+            <p>₹699</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=500" alt="Building Blocks">
+            <h3>Building Blocks</h3>
+            <p>₹799</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Happy Kids Toy Shop | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
